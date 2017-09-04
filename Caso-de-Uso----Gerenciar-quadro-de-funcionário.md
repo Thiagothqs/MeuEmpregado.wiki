@@ -1,18 +1,16 @@
 1. Diagrama de Caso de Uso
 
-
-2.Especificação de Caso de Uso
+2.Especificação de Caso de Uso  
 
 Neste caso de uso será feito o gerenciamento do quadro de funcionários, o empregador vai colocar alguns dados simples, como: A função que ele está procurando, o estado que ele procura o empregado e a cidade. Estes dados vão ser filtrados e comparados no banco de dados. Após a pesquisa ser feita, os resultados compatíveis vão ser mostrados na tela.
 
+2.1 Atores  
 
-2.1 Atores
-
-Empregador    
+Empregador
         
-2.2 Pré-Condições
+2.2 Pré-Condições    
 
-  Empregador, empregados e função precisam estar cadastrados no sistema para serem mostrados na lista.
+Empregador, empregados e função precisam estar cadastrados no sistema para serem mostrados na lista.
 
 2.3 Fluxo Principal
 
@@ -53,5 +51,6 @@ E) Sistema salva novo empregado.
 
 2.5 Validações e Restrições
 
+Só aparecerão na lista os empregados do mesmo estado e cidade e função selecionadas no combo box.
 
 3. Protótipos de Telas

@@ -1,6 +1,6 @@
 1. Diagrama de Caso de Uso
 
-
+![](https://i.imgur.com/gQLoo4K.png)
 
 2.Especificação de Caso de Uso  
 
@@ -56,3 +56,5 @@ E) Sistema salva novo empregado.
 Só aparecerão na lista os empregados do mesmo estado e cidade e função selecionadas no combo box.
 
 3. Protótipos de Telas
+
+![](https://i.imgur.com/ey71dKl.jpg)
